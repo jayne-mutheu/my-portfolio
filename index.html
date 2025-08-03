@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jennifer Mutheu - Web Developer based in Kenya. Passionate about building sleek, interactive websites." />
+  <title>Jennifer Mutheu - Web Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #007BFF;
+      padding: 1rem;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: flex-end;
+      list-style: none;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #FFD700;
+    }
+
+    #hero-section {
+      height: 100vh;
+      background-color: #007BFF;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    #hero-section img {
+      max-width: 150px;
+      border-radius: 50%;
+      margin-top: 20px;
+    }
+    #about, #skills, #contact{
+        margin: 10px;
+    }
+
+   
+
+    section {
+      margin-bottom: 2rem;
+      
+    }
+
+    h2 {
+      border-bottom: 2px solid #007BFF;
+      padding-bottom: 0.5rem;
+    }
+
+    #contact a{
+        text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #f1f1f1;
+    }
+
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      nav ul li {
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero-section">
+      
+      <img src="profile.jpeg" alt="Jennifer Mutheu" />
+      <h1>Hi, I'm Jennifer Mutheu</h1>
+      <p>Web Developer based in Kenya</p>
+    </section>
+
+   <section id="about">
+  <h2>About Me</h2>
+  <p>
+    Hello! I’m a passionate web developer based in Kenya, with a deep love for crafting sleek, interactive, and user-friendly websites. My journey in tech is fueled by a constant desire to learn, explore, and master the latest development tools and technologies. Whether it’s front-end design or back-end logic, I thrive on transforming ideas into seamless digital experiences that blend aesthetic appeal with functionality. When I’m not coding, I’m discovering new ways to elevate user engagement and pushing the boundaries of what the web can do.
+  </p>
+</section>
+
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Web Development</li>
+        <li>Web Design</li>
+        <li>Git</li>
+        <li>Github</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <ul>
+     <li>Phone number: <a href="tel:+254735453007 ">0735453007</a></li>
+     <li>Email: <a href="mailto:mweshjayne@gmail.com">mweshjayne@gmail.com</a></li>
+     <li>Whatsapp: <a href="https://wa.me/+254735453007">0735453007</a></li>
+     <li>Linkein: <a href="https://github.com/jayne-mutheu">jayne-mutheu</a></li>
+     <li>Github: <a href="https://www.linkedin.com/in/jayne-mwesh-108ba8371/">jayne-mwesh</a></li>
+     </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Jennifer Mutheu. All rights reserved.</p>
+  </footer>
+</body>
+</html>
